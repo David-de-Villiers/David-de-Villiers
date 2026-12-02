@@ -1,6 +1,6 @@
 # About Me
 
-I am a PhD Student (Electronic Engineering) at Stellenbosch University. Previously a Cyber Security Consultant at MWR CyberSec. Background in Computer Engineering (BEng) and Machine Learning and Artificial Intelligence (MSc). 
+PhD Student (Electronic Engineering) at Stellenbosch University. Previously a Cyber Security Consultant at MWR CyberSec. Background in Computer Engineering (BEng) and Machine Learning and Artificial Intelligence (MSc). 
 
 ## Areas of Interest
 - Probabilistic Machine Learning
